@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Maksym!
 
-<!--
-**satyrnik/satyrnik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Python Developer | Software Engineering
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a Software Engineering graduate with practical experience in web development and personal software projects.
+
+My main interests are Python development, backend systems, automation, and practical software solutions.
+
+I enjoy solving technical problems, exploring new technologies, and turning ideas into working applications.
+
+## Technical Skills
+
+- **Programming:** Python, HTML, CSS
+- **Development:** Object-Oriented Programming, Web Development, Automation
+- **Tools:** Git, GitHub, Visual Studio Code
+- **Currently developing:** REST APIs, FastAPI, JavaScript, React, SQL
+
+## Education
+
+**Yuriy Fedkovych Chernivtsi National University**
+
+Bachelor's Degree in Software Engineering | 2015–2019
+
+## Professional Interests
+
+- Backend Development
+- Software Engineering
+- Process Automation
+- API Integration
+- Data Processing
+
+## Languages
+
+- Ukrainian — Native
+- Russian — Native
+- English — Intermediate
+
+---
+
+Open to professional opportunities, technical challenges, and continuous learning.
